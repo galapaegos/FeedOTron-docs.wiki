@@ -3,7 +3,7 @@
 
 ## Contents
 * [Introduction](#Introduction)
-* [Installing / Upgrading](#Installing / Upgrading)
+* [Installation](#Installation)
 * [Guide](#Guide)
 * [Settings](#Settings)
 * [Issues](#Issues)
@@ -13,7 +13,7 @@
 
 This document will detail using Feed-O-Tron for managing media changes of cell culturing plates. The software was developed to use a Liconic Incubator, two Zebra barcode scanners (one handheld, one attached in a fixed position), and a generic computer with audio cues. In cell culturing, the actual media change is not expensive, however the process of finding, sanitizing, and moving into an appropriate hood or chamber is costly. This system is designed to assign plates to a certain group, and those groups are tied to certain days of the week. A user will request the days plates that need to have their media changed, and the process will begin by sorting the plates by media and patient in order to minimize contamination.
 
-## Installing / Upgrading
+## Installation
 
 All Feed-O-Tron installation packages will be located [here, link to follow]. Currently, upgrading should occur seamlessly by uninstalling older versions and installing newer version. All inventory data is stored under `<[User] / AppData / Roaming / Ohio State Iowa collab / Feed-O-Tron>`. 
 
