@@ -1,13 +1,13 @@
 
-<img width="256" height="256" alt="robo 256x256" src="https://github.com/user-attachments/assets/2c7c9479-85f6-4ce4-a84e-6701389fef01" />> 
+<img width="256" height="256" alt="robo 256x256" src="https://github.com/user-attachments/assets/2c7c9479-85f6-4ce4-a84e-6701389fef01" /> 
 
 ## Contents
-* Introduction
-* Installing / Upgrading
-* Guide
-* Settings
-* Issues
-* Troubleshooting
+* [Introduction](#Introduction)
+* [Installing / Upgrading](#Installing / Upgrading)
+* [Guide](#Guide)
+* [Settings](#Settings)
+* [Issues](#Issues)
+* [Troubleshooting](#Troubleshooting)
 
 ## Introduction
 
@@ -28,17 +28,17 @@ A user will need to add plates into the system before performing any feeding ope
 
 <img width="488" height="331" alt="image" src="https://github.com/user-attachments/assets/7b13953a-8671-4721-9294-45d8b31b5d27" />
 
-This dialog will populate the day of origination, barcode, patient id, group, passage, clone, and type of media used for this plate. Some of these options will have defaults, such as the Group defaulting to the day of the week when the scanner was clicked. Once all information as been entered, simply press Ok and use the barcode scanner for any additional plate(s) to be added to the system.
+This dialog will populate the day of origination, barcode, patient id, group, passage, clone, and type of media used for this plate. Some of these options will have defaults, such as the Group defaulting to the day of the week when the scanner was clicked. Once all information as been entered, simply press `Ok` and use the barcode scanner for any additional plate(s) to be added to the system.
 
-Once complete, the plates are 'known' to the system but not stored. To store these plates, press the 'Add Plates' button and place each plate onto the transfer station. After the plate has left and the transfer station has moved to the front, place the next plate and repeat.
+Once complete, the plates are *known* to the system but not stored. To store these plates, press the 'Add Plates' button and place each plate onto the transfer station. After the plate has left and the transfer station has moved to the front, place the next plate and repeat.
 
-If a user needs to perform a feeding or imaging operation on a collection of plates, the user will need to select the plates, choose the operation type, and then press 'Begin Operation'.
+If a user needs to perform a feeding or imaging operation on a collection of plates, the user will need to select the plates, choose the operation type, and then press `Begin Operation`.
 
 ### Selecting plates:
 Multiple methods can be used for selecting plates. The table can be filtered using the 'Show Patient ID' or by 'Show Group'. 
 The user can select plates using the following options:
-* 'Select All Plates' will select all currently visible plates in the table.
-* 'Select Todays Plates' will find all plates associated with the group that contains the current day. 
+* `Select All Plates` will select all currently visible plates in the table.
+* `Select Today's Plates` will find all plates associated with the group that contains the current day. 
 * The user can select each plate using a single click on the row with the desired plate, or they can drag and select multiple rows.
 
 ### Feeding / Imaging plates:
@@ -60,8 +60,8 @@ Since the user will have their hands inside the glove box performing the feeding
     [Patient Complete] - finished this patient and media combination
 ```  
 
-Note:
-If the user needs to take a break, this can occur at the beginning of a new patient. Do not remove the plate, just let it sit on the transfer station. After 30s, the plate will be stored back into the incubator. The user can resume by pressing the play button under system.
+> [Note]
+> If the user needs to take a break, this can occur at the beginning of a new patient. Do not remove the plate, just let it sit on the transfer station. After 30s, the plate will be stored back into the incubator. The user can resume by pressing the play button under system.
 
 ### Retiring plates:
 Once it is no longer necessary to track a plate, this plate can be retired by selecting the plate in the table, and pressing the 'Retire Plates' button. Each plate will be spit out one at a time
@@ -94,6 +94,19 @@ Any file missing will not play an auditory queue, but could have a delay. These 
 
 ## Issues
 
-The liconic incubator takes roughly 12-15s to retrieve or to store a single plate. 
+Issues are a way for checking if plates satisfy or do not satisfy a certain issue. Currently two issues are provided:
+- Checking for media changing after a certain number of days.
+- Checking that a plate has been fed within 3 days.
+
+These issues can be modified under `Configuration -> Issues`. 
+
+The user can highlight any detected issues using the `Find Issues` button. All found issues will be highlight yellow. Alternatively, the user can check the `Show Issues only` which will only show rows with problems.
 
 ## Troubleshooting
+
+> [!NOTE]
+> The liconic incubator takes roughly 12-15s to retrieve or to store a single plate. Before stopping or failing, make sure to wait a period of time!
+
+Here are a list of potential issues a user could encounter and how to handle the scenario:
+* Plates outside the incubator with no way to store.
+This problem can occur if an operation was aborted. The preferred method for handling this problem is to scan the barcode with the barcode reader, and this will allow you to `Add Plates` to store. The user will not be prompted with a dialog to enter information.
